@@ -1,6 +1,6 @@
 Welcome to the Yoot Tower wiki!
 
-[ Japanese translation: https://github.com/SimHacker/YootTower/wiki/%E3%83%9B%E3%83%BC%E3%83%A0 ]
+Japanese translation: https://github.com/SimHacker/YootTower/wiki/%E3%83%9B%E3%83%BC%E3%83%A0
 
 Maxis published SimTower by Yoot Saito, which later developed and published as Yoot Tower in the US and The Tower II in Japan, along with many plug-ins using Tower Kit.
 
