@@ -205,3 +205,307 @@ Iwata-san, thank you for everything. I don’t typically look up to a lot of peo
 
 岩田さん、ありがとうございました。そして、さようなら。[Yoot]
 
+Hacker News: Railroad Tycoon:
+
+https://news.ycombinator.com/item?id=13898241
+
+https://www.filfre.net/2017/03/railroad-tycoon/
+
+nodesocket on March 17, 2017
+
+Somewhat of a competitor, but any Sim Tower fans here? I was obsessed with everything Sim* but especially loved Sim Tower. Maxis was an amazing gaming company and actually my first entry into Macs. My friends dad had a Macintosh II, then classic, then LC, and I would spend hours playing games on them.
+
+xxr on March 17, 2017
+
+Interestingly, SimTower was published by Maxis but developed by OpenBook (later Vivarium), the Japanese developer that would later make Seaman for the Dreamcast.
+
+DonHopkins on March 18, 2017
+
+Yoot Saito just presented a classic game postmortem of "Seaman" [1] at the recent GDC.
+
+[1] http://schedule.gdconf.com/session/classic-game-postmortem-seaman
+
+Unfortunately I wasn't there to see it, but I saw him talk earlier about Seaman at GDC 2000, and it was fascinating to learn how he was able to pull off such an unprecedented original design, even supporting speech recognition on the Dreamcast!
+
+Announcement: Yoot Saito is coming to GDC 2017 to present a Classic Game Postmortem of Seaman! [2]
+
+[2] http://www.gdconf.com/news/yoot-saito-coming-gdc-2017-present-classic-game-postmortem-seaman/
+
+"Yutaka "Yoot" Saito, the talented game designer known for his idiosyncratic approach to game development, will be delivering a Classic Game Postmortem on his remarkable Dreamcast game 'Seaman' at GDC 2017! Saito's game development career took off in the early '90s when he created the game that was published by Maxis as 'SimTower', but it was after he founded his own studio Vivarium that he really came into his own. Under the Vivarium banner, Saito developed the groundbreaking virtual pet game 'Seaman' (lending his own face to the titular Seaman), its striking sequel 'Seaman 2', the pinball strategy game 'Odama', and the airport baggage management puzzle game 'Aero Porter'. Now, Saito is coming to GDC 2017 to speak at length about his work creating 'Seaman', a game that left an indelible mark on the fabric of both the game industry and pop culture at large. Don't miss it!"
+
+I just found the video of his GDC 2017 talk: Classic Game Postmortem: 'Seaman'! [3]
+
+[3] http://www.gdcvault.com/play/1024327/Classic-Game-Postmortem-Seaman
+
+And here's a review and summary of his talk. [4]
+
+[4] http://www.seganerds.com/2017/03/02/yoot-saito-gives-gdc-presentation-on-seaman-development/
+
+Hacker News: When SimCity Got Serious: Story of Maxis Business Simulations and SimRefinery (obscuritory.com)
+
+https://news.ycombinator.com/item?id=23236132
+
+https://obscuritory.com/sim/when-simcity-got-serious/
+
+griffinkelly on May 19, 2020
+
+I loved SimAnt and SimTower as a kid. I spent days playing those games, as well as SimCity.
+
+milesvp on May 19, 2020
+
+SimEarth really taught me the importance of critical mass. You could peter out if you didn’t marshal your resources to reach the next stage of the game.
+
+Oxygen Not Included is my simulation game of choice atm. It really punishes you if you don’t realize how quickly you’ll deplete some finite resource.
+
+AnssiH on May 19, 2020
+
+Interestingly, SimTower was not developed by Maxis but by the Japanese OPeNBooK, and was originally released in Japan as "The Tower". Maxis then published it in US as part of the Sim series.
+
+OPenBooK went on to develop Yoot Tower ("The Tower II" in Japan), a sequel to the original game, in 1998.
+
+Looking at their Wikipedia page ( https://en.wikipedia.org/wiki/Vivarium_Inc. ), seems Seaman and Seaman 2 were also theirs - interesting.
+
+Hacker News: List of Special Elevator Modes
+
+https://news.ycombinator.com/item?id=27776830
+
+https://elevation.fandom.com/wiki/List_of_elevator_special_modes
+
+pram on July 9, 2021
+
+If you love elevators try out SimTower, it's all about micromanaging them!
+
+ben_bai on July 9, 2021
+
+SimTower started as elevator simulator, and was then turned into a game.
+
+Also, this is a great talk if you want to know more about elevators: 
+
+Elevator Hacking: From the Pit to the Penthouse:
+
+https://www.youtube.com/watch?v=ZUvGfuLlZus
+
+Hacker News: Elevator Saga: An elevator programming game (2015)
+
+https://news.ycombinator.com/item?id=27487111
+
+https://play.elevatorsaga.com/
+
+SaberTail on June 12, 2021 | parent | next [–]
+
+As aidenn0 said, this sounds like SimTower and its sequel Yoot Tower. There's a section of the manual[1] called "A Message From Yoot Saito, Creator of Sim Tower" that describes how he started creating it because he was curious about elevator programming.
+
+[1] https://archive.org/details/SimTower_-_Manual_-_PC/page/n7/mode/2up
+
+aidenn0 on June 12, 2021
+
+Maybe Sim Tower? The game was pretty boring, but building and managing elevators to keep people happy was a fun challenge.
+
+noduerme on June 13, 2021
+
+Sim Tower and Sim Ant were both great network-building games. They seemed boring until you really delved into the details. Maxis was really genius up until EA bought them. Here's a pretty cool project they did that never came to light...
+
+https://www.gamesradar.com/simrefinery-the-lost-oil-plant-game-from-maxis-is-now-playable-in-your-browser/
+
+Hacker News: The Story of Maxis Software (1999):
+
+https://news.ycombinator.com/item?id=30141278
+
+https://web.archive.org/web/19991012021220/http://gamespot.com/features/maxis/index.html
+
+DonHopkins on Jan 31, 2022
+
+Here are some old Sims design documents:
+
+https://donhopkins.com/home/__/TheSims
+
+https://donhopkins.com/home/__/TheSimsDesignDocuments
+
+This one describes Maxis's philosophy of Sim game design:
+
+https://donhopkins.com/home/__/TheSimsDesignDocuments/MaxisSimRules.pdf
+
+MAXIS SIM GAME REQUIREMENTS
+
+SUMMARY
+
+The Maxis marketing department recently studied customer expectations of Maxis Sim games. The study revealed seven descriptions of what the Maxis Sim player thought a Sim game should be. While the “Seven Points of Sim” descriptions reflect customer expectations, they are not all necessarily the ingredients for a Sim game. To understand why Sim players perceive Sim games the way they do, we can look at the key factors that make a game a “Sim”.
+
+REQUIREMENTS FOR A MAXIS SIM GAME
+
+Dilemma
+
+Players must always grapple with difficult decisions. In SimCity, pollution may be a problem, but there might be a strong industrial demand. In SimTower, condo-dwellers will need elevators heading down, while office workers will need elevators heading up.
+
+Crisis
+
+Crisis can also mean disasters. Players occasionally need to abandon long term strategy in favor of short-term success. If a fire is burning in SimCity or SimTower, players might need to destroy all their creations in the surrounding area.
+
+Budgeting
+
+The amount of funding a player has acts as both a limiting factor and a kind of score. Every action by the player costs money - even mistakes - and there are no refunds. “Cheats” to gain more money are the most popular cheats.
+
+Aesthetics
+
+Artwork is important for players to admire their creations. Also, the ability to place buildings, zones, crops, etc. in various places that may not have relevance to the Sim, fakes players into believing that their city or tower designs are “better” than other’s. Finally, aesthetics are a form of reward for the player. In SimTower, an aesthetic reward for reaching the 100th floor is the ability to place a cathedral. This is akin to “winning”.
+
+Change in Rules over Time
+
+Rule changes cause players to change their playing strategy. In SimCity, demand for Industry is high at first, but then swings to Commerce. In SimTower, the placement of condos is important at first, but nearly irrelevant after the 3rd Star.
+
+Visual/Graphical Feedback
+
+A Simulator is nothing but formulae operating on a data set. The player’s main interpretation of the change in data is graphical, in the form of tall buildings in SimCity, and long elevator lines in SimTower. An example failure in graphical feedback is Outpost from Sierra, where player feedback is in the form of numbers in a dialog box.
+
+Cause & Effect are not Immediately Apparent
+
+Because of the interleaving data sets in the simulators, players may not initially understand why certain actions have unexpected effects. One of the compelling reasons to play is to discover and understand various causes and effects.
+
+Players are allowed to destroy their Creations
+
+Who says there is no violence in Sim games? A favorite activity of the Sim player is to save a “masterpiece” copy of their creation, then unleash disaster after disaster, and bulldoze like crazy.
+
+Hacker News: So You Think You Can Program an Elevator
+
+https://news.ycombinator.com/item?id=10889075
+
+https://github.com/mshang/python-elevator-challenge/blob/master/README.md
+
+logn on Jan 13, 2016
+
+This makes me want a hackable version of SimTower.
+
+prutschman on Jan 13, 2016
+
+I have a pet theory that Sim Tower came out of someone playing around with elevator algorithms for fun and then turning that into a game.
+
+cridenour on Jan 13, 2016
+
+Not a theory, reality. https://en.wikipedia.org/wiki/SimTower#Gameplay
+
+jcsnv on Jan 13, 2016
+
+Awesome, my favorite game when I was younger.
+
+Hacker News: Elevator Dispatch Algorithms:
+
+https://news.ycombinator.com/item?id=4347568
+
+http://www.smartplanet.com/blog/pure-genius/intelligent-elevators-answer-vertical-challenges/8191
+
+simcop2387 on Aug 6, 2012
+
+So how long before they can predict the future to be at the right place at the right time every time?
+
+It's certainly how interesting how critical a good setup can be to get a large skyscraper to actually work well. If they take too long to get to the people waiting then they need to leave or get to work. The old game SimTower is actually a pretty decent simulation of this kind of effect (if not still overly simplified).
+
+rmserror on Aug 7, 2012
+
+SimTower was /actually/ just built around an elevator simulator. "You guessed right," she said. "Sim Tower was built around a real elevator simulation program we bought from a Japanese guy." 
+
+http://www.gamasutra.com/view/feature/2150/the_designers_notebook_the_.php
+
+Hacker News: The SimCity Planning Commission Handbook:
+
+https://news.ycombinator.com/item?id=10168016
+
+http://archive.vg/blog/retro-book-look-the-simcity-planning-commission-handbook-publ-1990
+
+Tiktaalik on Sept 4, 2015
+
+SimCity and Cities: Skylines are still half stuck in 1950s era car oriented urban planning so they're not totally representative of the real world and modern urban planning. In these games public transportation options are limited, walkable public spaces such as pedestrian only streets and squares are not possible, and bike lanes do not exist. Additionally zoning is either residential, commercial or industrial, so there's no concept of mixed-use zoning (ie. commercial on the bottom of a building, residential on top) which you see everywhere.
+
+I'd love to see a smaller scale game that really focuses on these details. SimCity 4 and other games went in the other direction, building systems around how a metropolitan region of multiple cities would interact.
+
+douche on Sept 4, 2015
+
+SimTower sort of did this, within the context of a single skyscraper. I'm not sure if it is on GOG or anywhere else legitimate these days - odds are it might not be a simple matter to run on modern Windows, unless you want to spin up an XP VM.
+
+I spent way too many hours playing SimTower as a kid. It was pretty fun, especially if you took advantage of the infinite money cheat involving building a specific type of room in one certain place on the bottom of the level... Not bad for a game that was built around an elevator simulator 
+
+The Designer's Notebook: The Perils of Bottom-up Game Design:
+
+https://web.archive.org/web/20130510184845/http://www.gamasutra.com/view/feature/130563/the_designers_notebook_the_.php
+
+jcranmer on Sept 4, 2015
+
+I've very much enjoyed playing SimTower, and I still have a legitimate exe of it sitting around. But the game is a Win16 game, and my latest experience running it in WINE was crap (it became very easy to completely lock up X). Possibly it might make more sense running in Windows 3.1 in dosbox.
+
+Incidentally, this is a motivation for why I'm playing a bit with statically recompiling x86-16 code to run on x86-32.
+
+mosheroperandi on Sept 4, 2015
+
+It's actually available on iPad under it's Japanese release name:
+
+https://itunes.apple.com/us/app/yoot-tower/id379197311?mt=8
+
+amyjess on Sept 4, 2015
+
+Yoot Tower was actually the sequel to SimTower, not the Japanese name for it.
+
+Hacker News: Elevator Expert on How to Move 10k People Up a 118-Floor Skyscraper [video]
+
+https://news.ycombinator.com/item?id=39064171
+
+https://www.youtube.com/watch?v=dK6XZvIt22w
+
+robertlagrant 23 days ago
+
+If I remember the story correctly, the creator of Sim Tower[0] wondered the same, and discovered that the algorithms governing that were closely-guarded secrets. So he developed Sim Tower.
+
+[0] https://en.wikipedia.org/wiki/SimTower
+
+jvanderbot 23 days ago
+
+So, somewhat related. Is there a way to play Sim Tower nowadays? I regret that I never got that last star, and think about it once or twice a year.
+
+brirec 23 days ago
+
+Try https://infinitemac.org/
+
+Pick a System Software/Mac OS version (you probably want something like 7.5), then choose the SimTower disc from the CD-ROMs drawer at the bottom of the screen.
+
+4gotunameagain 22 days ago
+
+This has blown my mind, thank you.
+...but:
+
+The emulator encountered an error:
+
+Could not load disk chunk /CD-ROM/aHR0cHM6Ly9hcmNoaXZlLm9yZy9kb3dubG9hZC9TaW1Ub3dlck1hY09TL1NJTVRPV0VSLmJpbiNNT0RFMS8yMzUy/172097536-172228608.chunk#1313: HTTP status 500: ()
+
+duck 18 days ago
+
+There is a pretty cool PICO-8 remake:
+
+https://www.lexaloffle.com/bbs/?tid=46087
+
+adhesive_wombat 22 days ago
+
+> algorithms governing that were closely-guarded secrets
+
+Do many lifts have fancy algorithms in practice? I don't think I've ever had one go backwards to pick up a nearby floor, for example.
+
+I suppose optimising where the lift loiters while empty is something I wouldn't really notice happening.
+
+NoZebra120vClip 22 days ago
+
+> algorithms governing that were closely-guarded secrets
+
+[citation needed]
+
+I am not sure how you derived that conclusion from the article. The passage seems to imply little else than a company spokesman declined to divulge proprietary information to some random dude who cold-called them.
+
+robertlagrant 22 days ago
+
+> I am not sure how you derived that conclusion from the article.
+
+I didn't. I was saying I was trying to remember the story.
+
+DonHopkins 22 days ago
+
+I know Yoot Saito (creator of SimTower) from my time at Maxis, so I just gave him a cold call out of the blue and asked. ;) I caught him drinking Jack Daniels in a Japanese bar, but he had some time to chat.
+
+He said he once did a big interview with BBC about SimTower (which would be worth looking up and watching if you can find it), and had a friend who worked in the elevator industry, who told him generally about how elevators worked, but much of it was secret and proprietary, so he had to come up with how they worked in the game himself, based on the general ideas he learned and his own experience and imagination.
+
+He also said he's interested in releasing the original source code of SimTower as free open source software, like I did with the original SimCity Classic source code, so I volunteered to help him and find other people who could help. Anybody interested? ;)
