@@ -2,6 +2,16 @@ Welcome to the Yoot Tower wiki!
 
 Japanese translation: https://github.com/SimHacker/YootTower/wiki/%E3%83%9B%E3%83%BC%E3%83%A0
 
+Introduction
+
+The Yoot Tower wiki encompasses the evolution and development of the "SimTower" game, created by Yoot Saito and later developed into "Yoot Tower" in the US and "The Tower II" in Japan. Published by Maxis, the game, initially released as "SimTower: The Vertical Empire" (or "The Tower" in Japan), is a construction and management simulation game for Windows and Macintosh System 7, developed by OPeNBooK and published in November 1994. It involves building and managing a tower, placing various facilities to achieve a five-star rating while dealing with random events like terrorist acts.
+
+The Tower II introduced the "Tower Kit," an optional software allowing players to add new maps and stages, enhancing gameplay with new features. It also included a crossover element between redevelopment and a love story, set in New York. The game links to the movie "Gamera 3," featuring battles between Gamera and Gyaos in Tokyo, and offers a final showdown in Kyoto. Additionally, it offers a special package with maps related to the movie and various towerkit maps, enhancing the gaming experience.
+
+Discussions on Hacker News reflect the game's impact and its innovative approach to game design, including its start as an elevator simulator and its influence on the gaming community. Yoot Saito, the game's creator, also worked on other projects like "Mario Motors" and expressed interest in open-source development. His relationship with key figures in the gaming industry, such as Satoru Iwata and Shigeru Miyamoto, is highlighted, showcasing the game's significance in the industry and pop culture.
+
+Description
+
 Maxis published SimTower by Yoot Saito, which later developed and published as Yoot Tower in the US and The Tower II in Japan, along with many plug-ins using Tower Kit.
 
 https://en.wikipedia.org/wiki/SimTower
