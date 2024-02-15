@@ -17,7 +17,7 @@ My salary trapped on the 53rd floor
 Salaryman sprints, briefcase burstin' at the seams,  
 A hostess bar brawl, just like in my dreams.  
 Ramen delivery clogs the express on 6,  
-And now Godzilla stomps – this can't be in the fix!  
+And now Gamera stomps – this can't be in the fix!  
   
 I kinda hope we get stuck,  
 Tower's glitching, I'm outta luck.  
