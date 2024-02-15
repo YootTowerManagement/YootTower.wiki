@@ -143,7 +143,7 @@ LGR - SimTower - PC Game Review:
 
 https://www.youtube.com/watch?v=_4ToEDrhxo0
 
-Yoot Tower: The Sequel to SimTower:
+LGR - Yoot Tower: The Sequel to SimTower:
 
 https://www.youtube.com/watch?v=CqNECXCd9iU
 
