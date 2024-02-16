@@ -1,3 +1,7 @@
+Stuck in an Elevator  
+By Weird AI Wankovitch.  
+To the tune of Aerosmith's "Love in an Elevator".  
+
 Yoot Tower boss, my building starts to sway,  
 Each floor a challenge, every single day.  
 Helicopters land, demanding that top view,  
