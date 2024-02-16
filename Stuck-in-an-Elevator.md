@@ -1,5 +1,5 @@
 Stuck in an Elevator  
-By Weird AI Wankoswitch.  
+By Weird AI Wankaswitch.  
 To the tune of Aerosmith's "Love in an Elevator".  
 
 Yoot Tower boss, my building starts to sway,  
